@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محمد أيمن جمال عبد السلام | مهندس برمجيات</title>
+<title>CMA | محمد أيمن جمال عبد السلام — مهندس برمجيات</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* تعريف الثيمات الافتراضية والملونة */
@@ -65,10 +65,22 @@ header{
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:800;font-size:1.3rem}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:800;font-size:1.25rem}
+.brand-mark{
+  font-family:'Fira Code',monospace;
+  background:var(--elevated);
+  color:var(--primary);
+  border:1px solid var(--border);
+  padding:4px 10px;
+  border-radius:8px;
+  font-size:0.95rem;
+  letter-spacing:1px;
+}
 .brand span{color:var(--primary)}
-nav {display: flex; align-items: center; gap: 20px;}
+nav {display: flex; align-items: center; gap: 20px; flex-wrap: wrap;}
 nav ul{list-style:none;display:flex;gap:20px; align-items: center;}
 nav a{color:var(--muted);text-decoration:none;font-weight:600;transition:.3s}
 nav a:hover{color:var(--primary)}
@@ -151,15 +163,6 @@ nav a:hover{color:var(--primary)}
   padding:35px 25px;
   box-shadow:0 15px 35px rgba(0,0,0,0.4);
 }
-.phone-number{
-  font-family:'Fira Code',monospace;
-  font-size:1.8rem;
-  font-weight:800;
-  color:var(--text);
-  margin:15px 0 25px;
-  direction:ltr;
-  letter-spacing:2px;
-}
 .contact-actions{
   display:flex;
   justify-content:center;
@@ -167,24 +170,10 @@ nav a:hover{color:var(--primary)}
   gap:16px;
   margin-bottom:25px;
 }
-.btn-call{
-  background:var(--primary);
-  color:#fff;
-  padding:14px 26px;
-  border-radius:30px;
-  text-decoration:none;
-  font-weight:700;
-  font-size:1rem;
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  transition:.3s;
-}
-.btn-call:hover{background:var(--primary-h);transform:translateY(-2px);box-shadow:0 5px 15px var(--primary)}
 .btn-wa{
   background:var(--whatsapp);
   color:#fff;
-  padding:14px 26px;
+  padding:14px 28px;
   border-radius:30px;
   text-decoration:none;
   font-weight:700;
@@ -202,7 +191,7 @@ nav a:hover{color:var(--primary)}
 
 footer{background:#050203;border-top:1px solid var(--border);text-align:center;padding:24px 5%;color:var(--muted);font-size:.9rem}
 footer span{color:var(--primary);font-weight:700}
-@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center}.btns{justify-content:center}.phone-number{font-size:1.4rem}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center}.btns{justify-content:center}}
 </style>
 </head>
 <body>
@@ -214,6 +203,7 @@ footer span{color:var(--primary);font-weight:700}
       <path d="M24 72V28L50 54L76 28V72" stroke="var(--primary)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="50" cy="73" r="4.5" fill="var(--primary-h)"/>
     </svg>
+    <span class="brand-mark">CMA</span>
     <div>محمد أيمن <span>جمال</span></div>
   </a>
   <nav>
@@ -233,10 +223,10 @@ footer span{color:var(--primary);font-weight:700}
 
 <section class="hero">
   <div>
-    <div class="badge">&lt;FullStackDeveloper /&gt;</div>
+    <div class="badge">&lt;CMA / FullStackDeveloper /&gt;</div>
     <h1>أنا <span>محمد أيمن جمال عبد السلام</span></h1>
     <div class="typing-box">متخصص في: <span id="typing"></span></div>
-    <p>مهندس برمجيات ومطور أنظمة شاملة، أتقن بناء الحلول الرقمية المتكاملة باستخدام أحدث لغات البرمجة العالمية للويب، تطبيقات الهواتف، سطح المكتب، والذكاء الاصطناعي.</p>
+    <p>مهندس برمجيات ومطور أنظمة شاملة تحت علامة <strong>CMA</strong>، أتقن بناء الحلول الرقمية المتكاملة باستخدام أحدث لغات البرمجة العالمية للويب، تطبيقات الهواتف، سطح المكتب، والذكاء الاصطناعي.</p>
     <div class="btns">
       <a href="#projects" class="btn-p">استكشف المشاريع</a>
       <a href="#contact" class="btn-o">تواصل معي الآن</a>
@@ -249,10 +239,10 @@ footer span{color:var(--primary);font-weight:700}
       <span class="dot" style="background:#27c93f"></span>
     </div>
     <div class="term-b">
-      <div><span class="kw">const</span> <span class="vr">dev</span> = {</div>
+      <div><span class="kw">const</span> <span class="vr">cma</span> = {</div>
+      <div>&nbsp;&nbsp;<span class="pr">brand</span>: <span class="st">"CMA"</span>,</div>
       <div>&nbsp;&nbsp;<span class="pr">name</span>: <span class="st">"محمد أيمن جمال عبد السلام"</span>,</div>
       <div>&nbsp;&nbsp;<span class="pr">role</span>: <span class="st">"Software Engineer"</span>,</div>
-      <div>&nbsp;&nbsp;<span class="pr">phone</span>: <span class="st">"01008285782"</span>,</div>
       <div>&nbsp;&nbsp;<span class="pr">skills</span>: [<span class="st">"Python"</span>, <span class="st">"JS"</span>, <span class="st">"C++"</span>, <span class="st">"C#"</span>, <span class="st">"Java"</span>, <span class="st">"PHP"</span>, <span class="st">"Dart"</span>],</div>
       <div>&nbsp;&nbsp;<span class="pr">status</span>: <span class="st">"Available 🚀"</span></div>
       <div>};</div>
@@ -335,30 +325,24 @@ footer span{color:var(--primary);font-weight:700}
   </div>
   
   <div class="contact-box">
-    <div style="color: var(--muted); font-size: 0.95rem;">رقم الهاتف وواتساب</div>
-    <div class="phone-number">01008285782</div>
-    
     <div class="contact-actions">
-      <a href="tel:+201008285782" class="btn-call">
-        📞 اتصال هاتفي
-      </a>
-      <a href="https://wa.me/201008285782" target="_blank" class="btn-wa">
+      <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-wa">
         💬 مراسلة واتساب
       </a>
     </div>
 
     <div class="socials">
-      <a href="https://www.facebook.com/muhamadayman.alshaeir/?locale=ar_AR" target="_blank" class="s-btn">📘 فيسبوك</a>
-      <a href="https://www.instagram.com/mohammed_ayman_alshaeir/?hl=ar" target="_blank" class="s-btn">📸 انستجرام</a>
-      <a href="https://www.youtube.com/@mohammedpoet8741" target="_blank" class="s-btn">📺 يوتيوب</a>
-      <a href="mailto:contact@example.com" class="s-btn">✉️ البريد الإلكتروني</a>
-      <a href="https://linkedin.com" target="_blank" class="s-btn">💼 لينكد إن</a>
+      <a href="https://www.facebook.com/muhamadayman.alshaeir/?locale=ar_AR" target="_blank" rel="noopener noreferrer" class="s-btn">📘 فيسبوك</a>
+      <a href="https://www.instagram.com/mohammed_ayman_alshaeir/?hl=ar" target="_blank" rel="noopener noreferrer" class="s-btn">📸 انستجرام</a>
+      <a href="https://www.youtube.com/@mohammedpoet8741" target="_blank" rel="noopener noreferrer" class="s-btn">📺 يوتيوب</a>
+      <a href="https://mohammedpoet461-lab.github.io/MOAYMEN/" target="_blank" rel="noopener noreferrer" class="s-btn">🌐 موقعي السابق</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="s-btn">💼 لينكد إن</a>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>جميع الحقوق محفوظة &copy; 2026 | <span>محمد أيمن جمال عبد السلام</span></p>
+  <p>جميع الحقوق محفوظة &copy; 2026 | <span>CMA</span> — <span>محمد أيمن جمال عبد السلام</span></p>
 </footer>
 
 <script>
